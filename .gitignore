@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+*.db
+*.db-*
+backups/
+.env*
+.DS_Store
+# iCloud conflict copies
+* 2.*
