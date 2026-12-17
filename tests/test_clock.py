@@ -154,7 +154,7 @@ class Editing(Base):
 
     def test_categories(self):
         core.save_category(self.c, {"name": "Reading"})
-        self.assertEqual(core.categories(self.c)[-1]["color"], 7)
+        self.assertEqual(core.categories(self.c)[-1]["color"], len(db.DEFAULT_CATEGORIES) + 1)
         with self.assertRaises(core.ClockError):
             core.save_category(self.c, {"name": "reading"})
         core.save_category(self.c, {"id": 1, "archived": True})
